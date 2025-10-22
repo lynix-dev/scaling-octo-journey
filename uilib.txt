@@ -8,29 +8,29 @@ local Players = game:GetService("Players")
 local Player = Players.LocalPlayer
 local PlayerMouse = Player:GetMouse()
 
-          local redzlib = {
-	         Themes = {
-		         Unique = {
-      	["Color Hub 1"] = ColorSequence.new({
-	     	ColorSequenceKeypoint.new(0.00, Color3.fromRGB(1, 23, 9)),
-	     	ColorSequenceKeypoint.new(0.50, Color3.fromRGB(10, 35, 20)),
-	     	ColorSequenceKeypoint.new(1.00, Color3.fromRGB(1, 23, 9))
-	}),
-	       ["Color Hub 2"] = Color3.fromRGB(10, 30, 18),
-	       ["Color Stroke"] = Color3.fromRGB(20, 50, 35),
-       	["Color Theme"] = Color3.fromRGB(66, 134, 106),
-           ["Color Text"] = Color3.fromRGB(255, 255, 255),
-           ["Color Dark Text"] = Color3.fromRGB(180, 220, 190)
-        },
-	},
-	Info = {
-		Version = "1.1.0"
-	},
-	Save = {
-		UISize = {550, 380},
-		TabSize = 160,
-		Theme = "Unique"
-	},
+local redzlib = {
+    Themes = {
+        Coquette = {
+            ["Color Hub 1"] = ColorSequence.new({
+                ColorSequenceKeypoint.new(0.00, Color3.fromRGB(10, 35, 20)),
+                ColorSequenceKeypoint.new(0.50, Color3.fromRGB(15, 55, 30)),
+                ColorSequenceKeypoint.new(1.00, Color3.fromRGB(10, 35, 20))
+            }),
+            ["Color Hub 2"] = Color3.fromRGB(20, 50, 30),
+            ["Color Stroke"] = Color3.fromRGB(30, 70, 45),
+            ["Color Theme"] = Color3.fromRGB(50, 200, 90),
+            ["Color Text"] = Color3.fromRGB(255, 255, 255),
+            ["Color Dark Text"] = Color3.fromRGB(190, 220, 190)
+        }
+    },
+    Save = {
+        UISize = {550, 380},
+        TabSize = 160,
+        Theme = "Coquette"
+    }
+}
+
+return redzlib
 	Settings = {},
 	Connection = {},
 	Instances = {},
@@ -2676,5 +2676,6 @@ function redzlib:MakeWindow(Configs)
 	MinimizeButton.Activated:Connect(Window.MinimizeBtn)
 	return Window
 end
+
 
 return redzlib
